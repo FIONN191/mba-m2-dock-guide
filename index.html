@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>MacBook Air M2 千兆 / 2.5G USB-C 拓展坞选购指南（拼多多直达版）</title>
-  <meta name="description" content="专为 MacBook Air M2 整理的 USB 3.0 / Type-C 真千兆与 2.5G 拓展坞选购指南：避坑百兆 RTL8152、认准 RTL8153/RTL8156B 免驱芯片、拼多多单品直达链接与到手验机命令。" />
+  <meta name="description" content="专为 MacBook Air M2 整理的 USB 3.0 / Type-C 真千兆与 2.5G 拓展坞选购指南：避坑百兆 RTL8152、认准 RTL8153/RTL8156B 免驱芯片、区分带 HDMI 与不带 HDMI、拼多多单品直达链接与到手验机命令。" />
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
@@ -18,21 +18,22 @@
       <h1>MacBook Air M2 千兆 / 2.5G 拓展坞选购指南</h1>
       <p class="hero-sub">
         百兆网卡（<code>RTL8152 / 100baseTX</code>）在 macOS 跑代理或高并发长连接时极易触发内核 <code>ENOBUFS</code> 断流。
-        认准 <strong>RTL8153（千兆）</strong> 或 <strong>RTL8156B（2.5G）</strong> 真高速芯片，30–130 元即可一步到位。
+        认准 <strong>RTL8153（千兆）</strong> 或 <strong>RTL8156B（2.5G）</strong> 真高速芯片，按需选带 HDMI 或不带 HDMI 款即可。
       </p>
       <div class="hero-actions">
-        <a href="#picks" class="btn btn-primary">直达在售商品</a>
+        <a href="#no-hdmi" class="btn btn-primary">不带 HDMI（纯网口/轻便）</a>
+        <a href="#with-hdmi" class="btn btn-ghost">带 HDMI（可接显示器）</a>
         <a href="#verify" class="btn btn-ghost">到手 5 秒验千兆</a>
       </div>
     </div>
   </header>
 
   <main class="container">
-    <!-- 芯片避坑对比 -->
+    <!-- 芯片避坑对比（带直达链接） -->
     <section class="section" id="chips">
       <div class="section-head">
         <h2>下单前只看一件事：网口芯片</h2>
-        <p>十几元标“高速/千兆”的白牌拓展坞，很多底层还是百兆芯片。下单前务必看详情页或直接问客服芯片型号。</p>
+        <p>十几元标“高速/千兆”的白牌拓展坞，很多底层还是百兆芯片。每张芯片卡下方都附了对应实测款直达链接。</p>
       </div>
       <div class="chip-grid">
         <article class="chip-card chip-good">
@@ -43,7 +44,13 @@
             <li>协商速率：<code>1000baseT &lt;full-duplex&gt;</code></li>
             <li>适用场景：性价比办公、长连接代理、稳定上网</li>
           </ul>
+          <div class="chip-links">
+            <a class="chip-link chip-link-primary" href="https://mobile.yangkeduo.com/goods.html?goods_id=747734213797" target="_blank" rel="noopener noreferrer">拼多多单网卡 ¥31.92</a>
+            <a class="chip-link" href="https://mobile.yangkeduo.com/goods.html?goods_id=871260555560" target="_blank" rel="noopener noreferrer">拼多多 CM475 ¥76.42</a>
+            <a class="chip-link" href="https://www.goofish.com/search?q=RTL8153%20%E5%8D%83%E5%85%86%20%E6%89%A9%E5%B1%95%E5%9D%9E" target="_blank" rel="noopener noreferrer">闲鱼搜 RTL8153</a>
+          </div>
         </article>
+
         <article class="chip-card chip-good">
           <div class="chip-tag">极速 · 2.5G</div>
           <h3>Realtek RTL8156 / RTL8156B</h3>
@@ -52,7 +59,13 @@
             <li>协商速率：<code>2500Base-T &lt;full-duplex&gt;</code></li>
             <li>适用场景：2.5G 宽带/NAS、高速大文件传输</li>
           </ul>
+          <div class="chip-links">
+            <a class="chip-link chip-link-primary" href="https://mobile.yangkeduo.com/goods.html?goods_id=1035634735829" target="_blank" rel="noopener noreferrer">拼多多 CM648 ¥84</a>
+            <a class="chip-link" href="https://mobile.yangkeduo.com/goods.html?goods_id=1020423867677" target="_blank" rel="noopener noreferrer">拼多多 CM828 ¥123.99</a>
+            <a class="chip-link" href="https://www.goofish.com/search?q=RTL8156%202.5G%20%E6%89%A9%E5%B1%95%E5%9D%9E" target="_blank" rel="noopener noreferrer">闲鱼搜 2.5G</a>
+          </div>
         </article>
+
         <article class="chip-card chip-bad">
           <div class="chip-tag">避坑 · 仅百兆</div>
           <h3>Realtek RTL8152 / 无标百兆</h3>
@@ -61,160 +74,174 @@
             <li>协商速率：<code>100baseTX &lt;full-duplex&gt;</code></li>
             <li>常见价格：10–25 元未标注芯片的杂牌</li>
           </ul>
+          <div class="chip-links">
+            <a class="chip-link chip-link-warn" href="#verify">用终端命令自查是不是它 ↓</a>
+            <a class="chip-link" href="https://www.realtek.com/Product/Index?id=3991" target="_blank" rel="noopener noreferrer">Realtek 规格参考</a>
+          </div>
         </article>
       </div>
     </section>
 
-    <!-- 推荐清单 -->
+    <!-- 推荐清单：明确区分 不带 HDMI / 带 HDMI -->
     <section class="section" id="picks">
       <div class="section-head">
-        <h2>在售商品直达清单（拼多多单品 + 闲鱼捡漏）</h2>
+        <h2>在售商品直达清单（按是否带 HDMI 分类）</h2>
         <p>拼多多按钮可直接跳转对应商品页（未登录时按提示登录即可查看）；卡片图片为对应商品实时抓图，价格随平台优惠券浮动。</p>
       </div>
 
-      <div class="filter-bar" role="tablist" aria-label="按需求筛选">
+      <div class="filter-bar" role="tablist" aria-label="按是否带 HDMI 与预算筛选">
         <button class="filter-btn active" data-filter="all">全部方案</button>
-        <button class="filter-btn" data-filter="budget">极致省钱（¥31.9）</button>
-        <button class="filter-btn" data-filter="allinone">全能千兆（¥76.4）</button>
-        <button class="filter-btn" data-filter="fast">2.5G 极速（¥84–124）</button>
-        <button class="filter-btn" data-filter="used">闲鱼大厂拆机（¥50–120）</button>
+        <button class="filter-btn" data-filter="no-hdmi">不带 HDMI（纯网口/扩展）</button>
+        <button class="filter-btn" data-filter="with-hdmi">带 HDMI（可外接显示器）</button>
+        <button class="filter-btn" data-filter="fast">仅看 2.5G 极速</button>
       </div>
 
-      <div class="cards-grid">
-        <!-- Card 1 -->
-        <article class="product-card" data-category="budget">
-          <div class="card-media">
-            <img src="./assets/images/pdd-1.webp" alt="绿联 Type-C 千兆网卡 商品实拍图" loading="lazy" />
-            <span class="media-note">拼多多商品图</span>
-          </div>
-          <div class="card-body">
-            <div class="card-top">
-              <span class="tier-pill">极致省钱 · 销量 9251</span>
-              <span class="price-tag">¥31.92</span>
+      <!-- 分组 1：不带 HDMI -->
+      <div class="group-block" id="no-hdmi" data-group="no-hdmi">
+        <div class="group-header">
+          <span class="group-badge group-no-hdmi">不带 HDMI</span>
+          <h3>纯有线网口 / 无视频输出（更轻便、发热更低、价格更便宜）</h3>
+        </div>
+        <div class="cards-grid">
+          <article class="product-card" data-hdmi="no" data-speed="1g">
+            <div class="card-media">
+              <img src="./assets/images/pdd-1.webp" alt="绿联 Type-C 千兆网卡 商品实拍图" loading="lazy" />
+              <span class="media-note">拼多多商品图 · 无 HDMI</span>
             </div>
-            <h3>绿联 Type-C 转千兆网卡（免驱便携款）</h3>
-            <p class="card-desc">
-              只需要稳定插千兆网线、不需要额外 HDMI/读卡器时的最划算选择，体积小巧、发热低，MacBook 即插即用。
-            </p>
-            <div class="spec-list">
-              <span><strong>网口规格</strong>：1000Mbps 真千兆 RJ45（RTL8153 方案）</span>
-              <span><strong>参考销量</strong>：已售 9,251 件 · 平台限时优惠价</span>
-              <span><strong>渠道</strong>：拼多多单品直达</span>
+            <div class="card-body">
+              <div class="card-top">
+                <span class="tier-pill">极致省钱 · 销量 9251</span>
+                <span class="price-tag">¥31.92</span>
+              </div>
+              <h3>绿联 Type-C 转千兆网卡（免驱便携款）</h3>
+              <p class="card-desc">
+                只需要稳定插千兆网线、完全不需要外接显示器或额外 USB 口时的最划算选择，体积小巧、发热低，MacBook 即插即用。
+              </p>
+              <div class="spec-list">
+                <span><strong>HDMI</strong>：无（纯千兆 RJ45 单口）</span>
+                <span><strong>网口规格</strong>：1000Mbps 真千兆（RTL8153 方案）</span>
+                <span><strong>参考销量</strong>：已售 9,251 件 · 平台限时优惠价</span>
+              </div>
+              <div class="card-actions">
+                <a class="btn btn-primary" href="https://mobile.yangkeduo.com/goods.html?goods_id=747734213797" target="_blank" rel="noopener noreferrer">拼多多直达商品</a>
+                <button class="btn btn-outline copy-kw" data-kw="绿联 Type-C 千兆网卡 USB3.0">复制搜索词</button>
+              </div>
             </div>
-            <div class="card-actions">
-              <a class="btn btn-primary" href="https://mobile.yangkeduo.com/goods.html?goods_id=747734213797" target="_blank" rel="noopener noreferrer">拼多多直达商品</a>
-              <button class="btn btn-outline copy-kw" data-kw="绿联 Type-C 千兆网卡 USB3.0">复制搜索词</button>
-            </div>
-          </div>
-        </article>
+          </article>
 
-        <!-- Card 2 -->
-        <article class="product-card" data-category="allinone">
-          <div class="card-media">
-            <img src="./assets/images/pdd-2.webp" alt="绿联 CM475 千兆拓展坞 商品实拍图" loading="lazy" />
-            <span class="media-note">拼多多商品图</span>
-          </div>
-          <div class="card-body">
-            <div class="card-top">
-              <span class="tier-pill pill-hot">全能性价比 · 千兆</span>
-              <span class="price-tag">¥76.42</span>
+          <article class="product-card" data-hdmi="no" data-speed="1g">
+            <div class="card-media">
+              <img src="./assets/images/pdd-2.webp" alt="绿联 CM475 千兆拓展坞 商品实拍图" loading="lazy" />
+              <span class="media-note">拼多多商品图 · 无 HDMI</span>
             </div>
-            <h3>绿联 CM475 Type-C 千兆多合一扩展坞</h3>
-            <p class="card-desc">
-              适合 MacBook Air M2 只有两个 C 口的场景：集齐千兆有线网口、高速 USB 接口与供电扩展，日常办公一个搞定。
-            </p>
-            <div class="spec-list">
-              <span><strong>网口规格</strong>：1000Mbps 真千兆 RJ45</span>
-              <span><strong>特点</strong>：兼容雷电 4 / USB4，铝合金散热外壳</span>
-              <span><strong>渠道</strong>：拼多多单品直达</span>
+            <div class="card-body">
+              <div class="card-top">
+                <span class="tier-pill pill-hot">千兆扩展 · 多 USB 口</span>
+                <span class="price-tag">¥76.42</span>
+              </div>
+              <h3>绿联 CM475 Type-C 千兆多合一扩展坞</h3>
+              <p class="card-desc">
+                适合需要一边插千兆网线、一边接多个 USB-A 外设（键鼠/U盘/移动硬盘）但不需要 HDMI 投屏的用户，兼容性稳。
+              </p>
+              <div class="spec-list">
+                <span><strong>HDMI</strong>：无（专注网口 + USB 扩展 + 供电）</span>
+                <span><strong>网口规格</strong>：1000Mbps 真千兆 RJ45</span>
+                <span><strong>特点</strong>：兼容雷电 4 / USB4，铝合金散热外壳</span>
+              </div>
+              <div class="card-actions">
+                <a class="btn btn-primary" href="https://mobile.yangkeduo.com/goods.html?goods_id=871260555560" target="_blank" rel="noopener noreferrer">拼多多直达商品</a>
+                <button class="btn btn-outline copy-kw" data-kw="绿联 CM475 千兆">复制搜索词</button>
+              </div>
             </div>
-            <div class="card-actions">
-              <a class="btn btn-primary" href="https://mobile.yangkeduo.com/goods.html?goods_id=871260555560" target="_blank" rel="noopener noreferrer">拼多多直达商品</a>
-              <button class="btn btn-outline copy-kw" data-kw="绿联 CM475 千兆">复制搜索词</button>
-            </div>
-          </div>
-        </article>
+          </article>
 
-        <!-- Card 3: 2.5G 单网卡 -->
-        <article class="product-card" data-category="fast">
-          <div class="card-media">
-            <img src="./assets/images/pdd-3.webp" alt="绿联 CM648 2.5G 网卡 商品实拍图" loading="lazy" />
-            <span class="media-note">拼多多商品图</span>
-          </div>
-          <div class="card-body">
-            <div class="card-top">
-              <span class="tier-pill pill-pro">2.5G 极速 · 单网卡</span>
-              <span class="price-tag">¥84.00</span>
+          <article class="product-card" data-hdmi="no" data-speed="2.5g">
+            <div class="card-media">
+              <img src="./assets/images/pdd-3.webp" alt="绿联 CM648 2.5G 网卡 商品实拍图" loading="lazy" />
+              <span class="media-note">拼多多商品图 · 无 HDMI</span>
             </div>
-            <h3>绿联 CM648 Type-C 2.5Gbps 极速外置网卡</h3>
-            <p class="card-desc">
-              只要最快有线网速、预算不想上千元的最佳解：2.5G 带宽是普通千兆的 2.5 倍，macOS 原生免驱。
-            </p>
-            <div class="spec-list">
-              <span><strong>网口规格</strong>：2.5Gbps（RTL8156B 芯片）</span>
-              <span><strong>适合</strong>：2.5G 路由器/交换机/NAS 高速传输</span>
-              <span><strong>渠道</strong>：拼多多单品直达</span>
+            <div class="card-body">
+              <div class="card-top">
+                <span class="tier-pill pill-pro">2.5G 极速 · 纯网卡</span>
+                <span class="price-tag">¥84.00</span>
+              </div>
+              <h3>绿联 CM648 Type-C 2.5Gbps 极速外置网卡</h3>
+              <p class="card-desc">
+                只要最快有线网速、不需要 HDMI 的最佳解：2.5G 带宽是普通千兆的 2.5 倍，macOS 原生免驱。
+              </p>
+              <div class="spec-list">
+                <span><strong>HDMI</strong>：无（纯 2.5G RJ45 单口）</span>
+                <span><strong>网口规格</strong>：2.5Gbps（RTL8156B 芯片）</span>
+                <span><strong>适合</strong>：2.5G 路由器/交换机/NAS 高速传输</span>
+              </div>
+              <div class="card-actions">
+                <a class="btn btn-primary" href="https://mobile.yangkeduo.com/goods.html?goods_id=1035634735829" target="_blank" rel="noopener noreferrer">拼多多直达商品</a>
+                <button class="btn btn-outline copy-kw" data-kw="绿联 CM648 2.5G">复制搜索词</button>
+              </div>
             </div>
-            <div class="card-actions">
-              <a class="btn btn-primary" href="https://mobile.yangkeduo.com/goods.html?goods_id=1035634735829" target="_blank" rel="noopener noreferrer">拼多多直达商品</a>
-              <button class="btn btn-outline copy-kw" data-kw="绿联 CM648 2.5G">复制搜索词</button>
-            </div>
-          </div>
-        </article>
+          </article>
+        </div>
+      </div>
 
-        <!-- Card 4: 2.5G + 10Gbps 全能拓展坞 -->
-        <article class="product-card" data-category="fast">
-          <div class="card-media">
-            <img src="./assets/images/pdd-4.webp" alt="绿联 CM828 2.5G 10Gbps 拓展坞 商品实拍图" loading="lazy" />
-            <span class="media-note">拼多多商品图</span>
-          </div>
-          <div class="card-body">
-            <div class="card-top">
-              <span class="tier-pill pill-hot">百元最快 · 2.5G + 10G</span>
-              <span class="price-tag">¥123.99</span>
+      <!-- 分组 2：带 HDMI -->
+      <div class="group-block" id="with-hdmi" data-group="with-hdmi">
+        <div class="group-header">
+          <span class="group-badge group-with-hdmi">带 HDMI</span>
+          <h3>可外接显示器投屏（4K@60Hz / 多口桌面办公一步到位）</h3>
+        </div>
+        <div class="cards-grid">
+          <article class="product-card" data-hdmi="yes" data-speed="2.5g">
+            <div class="card-media">
+              <img src="./assets/images/pdd-4.webp" alt="绿联 CM828 2.5G 10Gbps 拓展坞 商品实拍图" loading="lazy" />
+              <span class="media-note">拼多多商品图 · 带 HDMI 4K60</span>
             </div>
-            <h3>绿联 CM828 鳍纹款（2.5G / 千兆网口 + 10Gbps + 4K60）</h3>
-            <p class="card-desc">
-              兼顾高速网口、10Gbps USB 3.2 传输、HDMI 4K@60Hz 投屏与 PD 供电，百元档综合性能天花板（下单注意选对应网口规格）。
-            </p>
-            <div class="spec-list">
-              <span><strong>USB 速率</strong>：10Gbps USB 3.2 Gen2</span>
-              <span><strong>视频/供电</strong>：HDMI 4K@60Hz + PD 100W</span>
-              <span><strong>渠道</strong>：拼多多单品直达</span>
+            <div class="card-body">
+              <div class="card-top">
+                <span class="tier-pill pill-hot">百元最快 · 带 HDMI 4K60</span>
+                <span class="price-tag">¥123.99</span>
+              </div>
+              <h3>绿联 CM828 鳍纹款（HDMI 4K60 + 10Gbps + 高速网口）</h3>
+              <p class="card-desc">
+                兼顾 4K@60Hz HDMI 投屏、10Gbps USB 3.2 高速传输、PD 供电与高速有线网口，百元档全能首选（下单注意选对应网口规格）。
+              </p>
+              <div class="spec-list">
+                <span><strong>HDMI</strong>：有（支持 4K@60Hz 高清外接显示器）</span>
+                <span><strong>USB 速率</strong>：10Gbps USB 3.2 Gen2 + PD 100W</span>
+                <span><strong>渠道</strong>：拼多多单品直达</span>
+              </div>
+              <div class="card-actions">
+                <a class="btn btn-primary" href="https://mobile.yangkeduo.com/goods.html?goods_id=1020423867677" target="_blank" rel="noopener noreferrer">拼多多直达商品</a>
+                <button class="btn btn-outline copy-kw" data-kw="绿联 CM828 2.5G">复制搜索词</button>
+              </div>
             </div>
-            <div class="card-actions">
-              <a class="btn btn-primary" href="https://mobile.yangkeduo.com/goods.html?goods_id=1020423867677" target="_blank" rel="noopener noreferrer">拼多多直达商品</a>
-              <button class="btn btn-outline copy-kw" data-kw="绿联 CM828 2.5G">复制搜索词</button>
-            </div>
-          </div>
-        </article>
+          </article>
 
-        <!-- Card 5: 闲鱼大厂拆机 -->
-        <article class="product-card" data-category="used">
-          <div class="card-media">
-            <img src="./assets/images/tier3-dell.jpg" alt="戴尔 DA300 / 联想大厂拆机拓展坞示意图" loading="lazy" />
-            <span class="media-note">功能示意图</span>
-          </div>
-          <div class="card-body">
-            <div class="card-top">
-              <span class="tier-pill pill-pro">大厂做工 · 闲鱼捡漏</span>
-              <span class="price-tag">¥50 – ¥120</span>
+          <article class="product-card" data-hdmi="yes" data-speed="1g">
+            <div class="card-media">
+              <img src="./assets/images/tier3-dell.jpg" alt="戴尔 DA300 / 联想大厂拆机拓展坞示意图" loading="lazy" />
+              <span class="media-note">功能示意图 · 带 HDMI</span>
             </div>
-            <h3>戴尔 DA300 / DA310 或 联想小新 7合1（闲置/拆机）</h3>
-            <p class="card-desc">
-              企业采购淘汰或个人闲置流出的原厂件，屏蔽和长期稳定性明显优于白牌。戴尔 DA300 闲鱼常在 80–120 元；联想小新 7合1 常在 50–70 元。
-            </p>
-            <div class="spec-list">
-              <span><strong>接口</strong>：千兆 RJ45 + HDMI + DP/VGA + USB-A + USB-C</span>
-              <span><strong>验货要点</strong>：让卖家确认“千兆网口正常、Mac 可识别、无进水暗病”</span>
-              <span><strong>渠道</strong>：闲鱼实时搜索</span>
+            <div class="card-body">
+              <div class="card-top">
+                <span class="tier-pill pill-pro">大厂做工 · 闲鱼捡漏</span>
+                <span class="price-tag">¥50 – ¥120</span>
+              </div>
+              <h3>戴尔 DA300 / DA310 或 联想小新 7合1（闲置/拆机）</h3>
+              <p class="card-desc">
+                企业采购淘汰或个人闲置流出的原厂件，带 HDMI 投屏与千兆网口，屏蔽和长期稳定性明显优于白牌。戴尔 DA300 闲鱼常在 80–120 元；联想小新 7合1 常在 50–70 元。
+              </p>
+              <div class="spec-list">
+                <span><strong>HDMI</strong>：有（DA300 还额外带 DP / VGA 接口）</span>
+                <span><strong>验货要点</strong>：让卖家确认“千兆网口、HDMI、Mac 识别均正常”</span>
+                <span><strong>渠道</strong>：闲鱼实时搜索</span>
+              </div>
+              <div class="card-actions">
+                <a class="btn btn-primary" href="https://www.goofish.com/search?q=%E6%88%B4%E5%B0%94%20DA300%20%E6%89%A9%E5%B1%95%E5%9D%9E" target="_blank" rel="noopener noreferrer">闲鱼搜 戴尔 DA300</a>
+                <a class="btn btn-outline" href="https://www.goofish.com/search?q=%E8%81%94%E6%83%B3%E5%B0%8F%E6%96%B0%207%E5%90%881%20%E6%89%A9%E5%B1%95%E5%9D%9E%20%E5%8D%83%E5%85%86" target="_blank" rel="noopener noreferrer">闲鱼搜 联想 7合1</a>
+              </div>
             </div>
-            <div class="card-actions">
-              <a class="btn btn-primary" href="https://www.goofish.com/search?q=%E6%88%B4%E5%B0%94%20DA300%20%E6%89%A9%E5%B1%95%E5%9D%9E" target="_blank" rel="noopener noreferrer">闲鱼搜 戴尔 DA300</a>
-              <a class="btn btn-outline" href="https://www.goofish.com/search?q=%E8%81%94%E6%83%B3%E5%B0%8F%E6%96%B0%207%E5%90%881%20%E6%89%A9%E5%B1%95%E5%9D%9E%20%E5%8D%83%E5%85%86" target="_blank" rel="noopener noreferrer">闲鱼搜 联想 7合1</a>
-            </div>
-          </div>
-        </article>
+          </article>
+        </div>
       </div>
     </section>
 

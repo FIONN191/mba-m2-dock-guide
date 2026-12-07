@@ -31,6 +31,7 @@ document.querySelectorAll(".copy-kw").forEach((btn) => {
 
 const filterBtns = document.querySelectorAll(".filter-btn");
 const cards = document.querySelectorAll(".product-card");
+const groups = document.querySelectorAll(".group-block");
 
 filterBtns.forEach((btn) => {
   btn.addEventListener("click", () => {
@@ -39,12 +40,20 @@ filterBtns.forEach((btn) => {
     btn.classList.add("active");
 
     cards.forEach((card) => {
-      const cat = card.getAttribute("data-category");
-      if (filter === "all" || cat === filter) {
-        card.classList.remove("hidden");
-      } else {
-        card.classList.add("hidden");
-      }
+      const hdmi = card.getAttribute("data-hdmi");
+      const speed = card.getAttribute("data-speed");
+      let show = false;
+      if (filter === "all") show = true;
+      else if (filter === "no-hdmi") show = hdmi === "no";
+      else if (filter === "with-hdmi") show = hdmi === "yes";
+      else if (filter === "fast") show = speed === "2.5g";
+
+      card.classList.toggle("hidden", !show);
+    });
+
+    groups.forEach((group) => {
+      const visibleCards = group.querySelectorAll(".product-card:not(.hidden)").length;
+      group.classList.toggle("hidden", visibleCards === 0);
     });
   });
 });

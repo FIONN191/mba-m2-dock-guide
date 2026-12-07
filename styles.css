@@ -138,10 +138,91 @@ code {
 }
 
 .chip-card ul {
-  margin: 0;
+  margin: 0 0 14px;
   padding-left: 18px;
   font-size: 13px;
   color: var(--muted);
+}
+
+.chip-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: auto;
+}
+
+.chip-link {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  border: 1px solid var(--border);
+  background: var(--surface-alt);
+  color: var(--text);
+  transition: all 0.15s ease;
+}
+
+.chip-link:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.chip-link-primary {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #fff;
+}
+
+.chip-link-primary:hover {
+  background: var(--primary-hover);
+  color: #fff;
+}
+
+.chip-link-warn {
+  background: var(--bad-bg);
+  border-color: #fecaca;
+  color: var(--bad);
+}
+
+.group-block {
+  margin-top: 28px;
+}
+
+.group-block.hidden {
+  display: none;
+}
+
+.group-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.group-header h3 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.group-badge {
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 999px;
+}
+
+.group-no-hdmi {
+  background: #e0f2fe;
+  color: #0369a1;
+}
+
+.group-with-hdmi {
+  background: #fef3c7;
+  color: #b45309;
 }
 
 .chip-tag {
