@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MacBook Air M2 千兆 USB-C 拓展坞选购指南（拼多多 / 闲鱼高性价比版）</title>
+  <meta name="description" content="专为 MacBook Air M2 整理的 USB 3.0 / Type-C 真千兆拓展坞选购指南：避坑百兆 RTL8152、认准 RTL8153/AX88179 免驱芯片、拼多多与闲鱼高性价比型号对比及到手验机命令。" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <div class="badge-row">
+        <span class="badge badge-primary">MacBook Air M2 实测避坑</span>
+        <span class="badge">macOS 免驱千兆</span>
+        <span class="badge">拼多多 / 闲鱼性价比</span>
+      </div>
+      <h1>MacBook Air M2 千兆 USB-C 拓展坞选购指南</h1>
+      <p class="hero-sub">
+        百兆网卡（<code>RTL8152 / 100baseTX</code>）在 macOS 跑代理或高并发长连接时极易触发内核 <code>ENOBUFS</code> 断流。
+        认准 <strong>RTL8153 / AX88179</strong> 真千兆芯片，30–120 元即可一步到位。
+      </p>
+      <div class="hero-actions">
+        <a href="#picks" class="btn btn-primary">看性价比推荐</a>
+        <a href="#verify" class="btn btn-ghost">到手 5 秒验千兆</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- 芯片避坑对比 -->
+    <section class="section" id="chips">
+      <div class="section-head">
+        <h2>下单前只看一件事：网口芯片</h2>
+        <p>十几元标“高速/千兆”的白牌拓展坞，很多底层还是百兆芯片。下单前务必看详情页或直接问客服芯片型号。</p>
+      </div>
+      <div class="chip-grid">
+        <article class="chip-card chip-good">
+          <div class="chip-tag">推荐 · 真千兆</div>
+          <h3>Realtek RTL8153 / RTL8153B</h3>
+          <p>macOS 原生免驱、发热量低、兼容性最稳，是绿联、联想、山泽等主流千兆拓展坞最常用的方案。</p>
+          <ul>
+            <li>协商速率：<code>1000baseT &lt;full-duplex&gt;</code></li>
+            <li>适用场景：日常办公、长连接代理、NAS 传输</li>
+          </ul>
+        </article>
+        <article class="chip-card chip-good">
+          <div class="chip-tag">推荐 · 真千兆</div>
+          <h3>ASIX AX88179 / AX88179A</h3>
+          <p>老牌千兆 USB 网卡芯片，高负载持续下载稳定，常见于部分中高端扩展坞和商务配件。</p>
+          <ul>
+            <li>协商速率：<code>1000baseT &lt;full-duplex&gt;</code></li>
+            <li>适用场景：大流量下载、外接多设备</li>
+          </ul>
+        </article>
+        <article class="chip-card chip-bad">
+          <div class="chip-tag">避坑 · 仅百兆</div>
+          <h3>Realtek RTL8152 / 无标百兆</h3>
+          <p>系统识别为 <code>USB 10/100 LAN</code>，物理上限只有 100Mbps，突发发包易打满发送队列导致断连。</p>
+          <ul>
+            <li>协商速率：<code>100baseTX &lt;full-duplex&gt;</code></li>
+            <li>常见价格：10–25 元未标注芯片的杂牌</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3 档推荐 -->
+    <section class="section" id="picks">
+      <div class="section-head">
+        <h2>高性价比推荐清单（拼多多 / 闲鱼）</h2>
+        <p>以下配图为功能示意图；点击按钮可直接复制拼多多搜索词或跳转闲鱼实时搜索页比价。</p>
+      </div>
+
+      <div class="filter-bar" role="tablist" aria-label="按需求筛选">
+        <button class="filter-btn active" data-filter="all">全部方案</button>
+        <button class="filter-btn" data-filter="budget">极致省钱（30–55元）</button>
+        <button class="filter-btn" data-filter="allinone">全能办公（50–85元）</button>
+        <button class="filter-btn" data-filter="used">闲鱼大厂拆机（50–120元）</button>
+      </div>
+
+      <div class="cards-grid">
+        <!-- Card 1 -->
+        <article class="product-card" data-category="budget">
+          <div class="card-media">
+            <img src="./assets/images/tier1-dongle.jpg" alt="Type-C 千兆网卡 + USB 3.0 示意图" loading="lazy" />
+            <span class="media-note">功能示意图</span>
+          </div>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="tier-pill">极致省钱档</span>
+              <span class="price-tag">¥30 – ¥55</span>
+            </div>
+            <h3>绿联 / 山泽 / 优越者 Type-C 千兆网卡（带 3×USB 3.0）</h3>
+            <p class="card-desc">
+              只需要稳定插千兆网线 + 接鼠标/U盘、不需要 HDMI 投屏时的最划算选择，轻便发热低。
+            </p>
+            <div class="spec-list">
+              <span><strong>芯片</strong>：RTL8153 / RTL8153B</span>
+              <span><strong>接口</strong>：RJ45 千兆 + 3×USB-A 3.0（另有纯单网口版约 30–40 元）</span>
+              <span><strong>主推渠道</strong>：拼多多全新</span>
+            </div>
+            <div class="card-actions">
+              <button class="btn btn-primary copy-kw" data-kw="绿联 Type-C 千兆网卡 USB3.0 RTL8153">复制拼多多搜索词</button>
+              <a class="btn btn-outline" href="https://www.goofish.com/search?q=%E7%BB%BF%E8%81%94%20Type-C%20%E5%8D%83%E5%85%86%E7%BD%91%E5%8D%A1%20RTL8153" target="_blank" rel="noopener noreferrer">闲鱼搜同款</a>
+              <a class="btn btn-link" href="https://www.lulian.cn/" target="_blank" rel="noopener noreferrer">绿联官网参考</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="product-card" data-category="allinone">
+          <div class="card-media">
+            <img src="./assets/images/tier2-hub.jpg" alt="Type-C 多合一千兆拓展坞示意图" loading="lazy" />
+            <span class="media-note">功能示意图</span>
+          </div>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="tier-pill pill-hot">最推荐 · 全能办公</span>
+              <span class="price-tag">¥50 – ¥85</span>
+            </div>
+            <h3>绿联 CM475 五合一 / 毕亚兹 千兆 6合1 拓展坞</h3>
+            <p class="card-desc">
+              MacBook Air M2 只有两个 C 口，带 100W PD 供电口可边充边用，接移动硬盘不易掉盘，兼顾投屏与千兆有线。
+            </p>
+            <div class="spec-list">
+              <span><strong>芯片</strong>：RTL8153 / AX88179A（下单前核对千兆版）</span>
+              <span><strong>接口</strong>：RJ45 千兆 + 100W PD + USB 3.0 + HDMI（视具体款）</span>
+              <span><strong>主推渠道</strong>：拼多多百亿补贴 / 官方店</span>
+            </div>
+            <div class="card-actions">
+              <button class="btn btn-primary copy-kw" data-kw="绿联 CM475 千兆 扩展坞">复制拼多多搜索词</button>
+              <a class="btn btn-outline" href="https://www.goofish.com/search?q=%E7%BB%BF%E8%81%94%20CM475%20%E6%89%A9%E5%B1%95%E5%9D%9E" target="_blank" rel="noopener noreferrer">闲鱼搜同款</a>
+              <a class="btn btn-link" href="https://www.lulian.cn/" target="_blank" rel="noopener noreferrer">绿联官网参考</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="product-card" data-category="used">
+          <div class="card-media">
+            <img src="./assets/images/tier3-dell.jpg" alt="戴尔 DA300 / 联想大厂拆机拓展坞示意图" loading="lazy" />
+            <span class="media-note">功能示意图</span>
+          </div>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="tier-pill pill-pro">大厂做工 · 闲鱼捡漏</span>
+              <span class="price-tag">¥50 – ¥120</span>
+            </div>
+            <h3>戴尔 DA300 / DA310 或 联想小新 7合1（闲置/拆机）</h3>
+            <p class="card-desc">
+              企业采购淘汰或个人闲置流出的原厂件，屏蔽和长期稳定性明显优于白牌。戴尔 DA300 原价两三百，闲鱼常在 80–120 元；联想小新 7合1 常在 50–70 元。
+            </p>
+            <div class="spec-list">
+              <span><strong>接口</strong>：千兆 RJ45 + HDMI + DP/VGA + USB-A + USB-C</span>
+              <span><strong>验货要点</strong>：让卖家确认“千兆网口正常、Mac 可识别、无进水暗病”</span>
+              <span><strong>主推渠道</strong>：闲鱼个人闲置</span>
+            </div>
+            <div class="card-actions">
+              <a class="btn btn-primary" href="https://www.goofish.com/search?q=%E6%88%B4%E5%B0%94%20DA300%20%E6%89%A9%E5%B1%95%E5%9D%9E" target="_blank" rel="noopener noreferrer">闲鱼搜 戴尔 DA300</a>
+              <a class="btn btn-outline" href="https://www.goofish.com/search?q=%E8%81%94%E6%83%B3%E5%B0%8F%E6%96%B0%207%E5%90%881%20%E6%89%A9%E5%B1%95%E5%9D%9E%20%E5%8D%83%E5%85%86" target="_blank" rel="noopener noreferrer">闲鱼搜 联想 7合1</a>
+              <button class="btn btn-link copy-kw" data-kw="联想小新 7合1 扩展坞 千兆">复制搜索词</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 到手验机 -->
+    <section class="section verify-box" id="verify">
+      <div class="section-head">
+        <h2>到手 5 秒验收：确认跑满真千兆</h2>
+        <p>插上网线后（需确保网线为超五类/六类且路由器端口为千兆），在 macOS 终端运行下面任意一条命令检查：</p>
+      </div>
+      <div class="cmd-grid">
+        <div class="cmd-card">
+          <div class="cmd-header">
+            <span>1. 查看所有有线网卡接口名</span>
+            <button class="btn-mini copy-kw" data-kw="networksetup -listallhardwareports">复制命令</button>
+          </div>
+          <pre><code>networksetup -listallhardwareports</code></pre>
+          <p class="cmd-note">确认看到的是 <code>USB 10/100/1000 LAN</code>（而不是 <code>USB 10/100 LAN</code>）。</p>
+        </div>
+        <div class="cmd-card">
+          <div class="cmd-header">
+            <span>2. 查看实际协商速率（把 en5 换成你的接口）</span>
+            <button class="btn-mini copy-kw" data-kw="ifconfig | grep -E 'en[0-9]|media:'">复制命令</button>
+          </div>
+          <pre><code>ifconfig | grep -E 'en[0-9]|media:'</code></pre>
+          <p class="cmd-note">必须出现 <code>1000baseT &lt;full-duplex&gt;</code>；如果仍是 <code>100baseTX</code>，先换网线/路由器口，否则直接退货。</p>
+        </div>
+      </div>
+      <div class="tip-banner">
+        <strong>Mac 系统设置提醒：</strong>更换千兆拓展坞后，记得去 <strong>系统设置 → 网络 → 设定服务顺序</strong>，把新的千兆有线拖回 <strong>Wi-Fi</strong> 上方，才能优先走有线带宽。
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>MacBook Air M2 千兆拓展坞选购指南 · 价格区间为日常行情参考，具体以拼多多/闲鱼实时页面为准。</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="./app.js"></script>
+</body>
+</html>
